@@ -1,15 +1,5 @@
 Welcome to the facenet wiki!
 Validate on LFW
-David Sandberg edited this page on 14 May · 10 revisions
- Pages 6
-Home
-Classifier training of inception resnet v1
-Train a classifier on own images
-Triplet loss training
-Validate on LFW
-Variational autoencoder
-Clone this wiki locally
-
 
 https://github.com/davidsandberg/facenet.wiki.git
  Clone in Desktop
@@ -56,6 +46,7 @@ If you don not have your own trained model that you would like to test and easy 
 model-20170512-110547.ckpt-250000.data-00000-of-00001
 model-20170512-110547.ckpt-250000.index
 model-20170512-110547.meta
+
 6. Run the test
 
 The test is ran using validate_on_lfw:
@@ -77,3 +68,12 @@ Accuracy: 0.992+-0.003
 Validation rate: 0.97733+-0.01340 @ FAR=0.00100
 Area Under Curve (AUC): 1.000
 Equal Error Rate (EER): 0.007# 
+David Sandberg edited this page on 14 May · 10 revisions
+ Pages 6
+Home
+Classifier training of inception resnet v1
+Train a classifier on own images
+Triplet loss training
+Validate on LFW
+Variational autoencoder
+Clone this wiki locally
